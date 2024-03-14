@@ -1,5 +1,25 @@
 Welcome to the electronic wiki!
 
+Tentu, berikut adalah beberapa kombinasi elemen rangkaian elektronika beserta namanya:
+
+1. R - Resistor
+2. C - Kapasitor
+3. L - Induktor
+4. RC - Filter Resistor-Kapasitor
+5. RL - Filter Resistor-Induktor
+6. RLC - Filter Resistor-Kapasitor-Induktor
+7. LC - Filter Kapasitor-Induktor
+8. Op-Amp - Operational Amplifier
+9. Transformer - Transformator
+10. Diode - Dioda
+11. Transistor - Transistor
+12. Capacitor Bank - Bank Kapasitor
+13. Voltage Regulator - Regulator Tegangan
+14. Choke Coil - Choke Coil
+15. Voltage Divider - Pembagi Tegangan
+
+Ini adalah beberapa kombinasi umum elemen rangkaian elektronika dan nama-nama yang biasanya digunakan untuk mengidentifikasi masing-masing kombinasi tersebut.
+
 
 Untuk catu daya AC, tegangan dan arus pada kapasitor akan mengalami perubahan secara periodik. Dalam kasus ini, tegangan pada kapasitor akan mengikuti bentuk gelombang sinusoidal. Arus pada kapasitor akan selalu berselisih fase \( \frac{\pi}{2} \) atau \( 90^\circ \) terhadap tegangan pada kapasitor.
 
